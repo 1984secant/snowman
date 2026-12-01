@@ -1,5 +1,6 @@
 // ADD YOUR ARRAY OF WORDS HERE
-let words = ["present", "snow", "gift", "christmas", "elf", "santa"]
+let words = ["present", "snow", "gift", "christmas", "elf", "santa", "mistletoe"];
+
 
 var snowmanParts = [".hat", ".face", ".scarf", ".hands", ".body-top", ".body-middle", ".body-bottom"];
 var randomWord = getRandomWord(words);
@@ -18,13 +19,17 @@ function handleKeyboardClick(event){
   var clickedLetter = clickedElement.textContent;
   var hasMatch = checkForMatch(clickedLetter);
 
-  if (!hasMatch) {
+if (!hasMatch) {
     // What function do we call??
     checkForLoser();
+    removeSnowmanPart();
+
   } else {
     // What function do we call??
+    checkForWinner();
   }
 }
+
 
 function checkForMatch(clickedLetter) {
  var hiddenLetterElements = document.querySelectorAll(".hidden");
@@ -83,10 +88,9 @@ function checkForLoser(){
 // CHECK FOR WINNER FUNCTION HERE
 
 function checkForWinner(){
-    let  hiddenLetterElements = document.querySelectorAll(".hidden")
+    let  hiddenLetterElements = document.querySelectorAll(".hidden");
+    if(hiddenLetterElements.length==0){
+      keyboardContainer.innerHTML = "<h2>You Win!</h2>";
+    }
     
 }
-
-
-
-
