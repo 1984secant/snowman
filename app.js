@@ -1,5 +1,5 @@
 // ADD YOUR ARRAY OF WORDS HERE
-let words = ["present", "snow", "gift", "christmas", "elf", "santa", "mistletoe"];
+let words = ["PRESENT", "SNOW", "GIFT", "CHRISTMAS", "ELF", "SANTA", "MISTLETOE"];
 
 
 var snowmanParts = [".hat", ".face", ".scarf", ".hands", ".body-top", ".body-middle", ".body-bottom"];
